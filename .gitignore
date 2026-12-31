@@ -1,0 +1,8 @@
+work/
+__pycache__/
+*.pyc
+data/geo/*.geojson
+# inputs kept out of the public repository, see README
+data/raw/*
+data/published/*
+!data/*/.gitkeep

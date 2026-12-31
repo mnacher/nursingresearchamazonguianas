@@ -1,0 +1,19 @@
+,OR,lo,hi,p
+Intercept,0.03,0.02,0.04,0.0
+"C(lang, Treatment('pt'))[T.en]",24.23,20.44,28.73,0.0
+"C(lang, Treatment('pt'))[T.es]",1.02,0.61,1.73,0.9325
+"C(lang, Treatment('pt'))[T.other]",21.84,10.74,44.38,0.0
+"C(terr, Treatment('Brazilian Amazon'))[T.Andean]",2.06,1.45,2.93,0.0001
+"C(terr, Treatment('Brazilian Amazon'))[T.Guianas]",0.52,0.4,0.67,0.0
+"C(terr, Treatment('Brazilian Amazon'))[T.Not placed]",0.77,0.6,0.99,0.045
+"C(period, Treatment('2020–2026'))[T.2010–2014]",2.13,1.64,2.78,0.0
+"C(period, Treatment('2020–2026'))[T.2015–2019]",1.3,1.08,1.56,0.0049
+"C(period, Treatment('2020–2026'))[T.<2010]",3.77,2.91,4.88,0.0
+"C(main_theme, Treatment('Other / general'))[T.Chronic disease, cancer & ageing]",1.41,1.08,1.85,0.0114
+"C(main_theme, Treatment('Other / general'))[T.Hospital care & patient safety]",0.8,0.59,1.09,0.165
+"C(main_theme, Treatment('Other / general'))[T.Indigenous & traditional peoples]",2.45,1.58,3.79,0.0001
+"C(main_theme, Treatment('Other / general'))[T.Infectious diseases]",2.53,1.94,3.29,0.0
+"C(main_theme, Treatment('Other / general'))[T.Maternal, newborn & child]",1.27,0.97,1.65,0.077
+"C(main_theme, Treatment('Other / general'))[T.Mental health]",1.15,0.82,1.6,0.4174
+"C(main_theme, Treatment('Other / general'))[T.Nursing education & workforce]",0.87,0.65,1.16,0.3395
+"C(main_theme, Treatment('Other / general'))[T.Primary & community care]",1.16,0.81,1.66,0.4221

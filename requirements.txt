@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy
+scipy
+statsmodels
+scikit-learn
+openpyxl
+matplotlib>=3.7
+geopandas>=0.14
+pyogrio
+networkx>=3.2

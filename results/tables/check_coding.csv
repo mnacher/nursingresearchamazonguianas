@@ -1,0 +1,27 @@
+variable,records,agreement %,kappa
+main theme,9545,92.2,0.911
+territories studied,9545,100.0,1.0
+dim: Professional autonomy,9545,99.8,0.983
+dim: Advanced practice & task shifting,9545,100.0,1.0
+dim: Nursing education,9545,99.8,0.995
+dim: Academic & research capacity,9545,99.8,0.981
+dim: Prevention & health promotion,9545,99.8,0.996
+dim: Territorial adaptation,9545,99.7,0.983
+dim: Cultural adaptation,9545,99.9,0.986
+dim: Working conditions,9545,99.8,0.986
+dim: Quality & safety of care,9545,99.9,0.996
+dim: Community participation,9545,99.9,0.979
+challenge: Geographical isolation,9545,99.6,0.978
+challenge: Cultural diversity,9545,100.0,0.997
+challenge: Physician scarcity & task shifting,9545,99.9,0.958
+challenge: Cross-border mobility & migration,9545,100.0,0.995
+challenge: Tropical environment,9545,99.9,0.994
+challenge: Limited specialized services & referral,9545,99.9,0.986
+challenge: Any Amazon-specific challenge,9545,99.5,0.986
+nephrology subset,9545,99.9,0.958
+inclusion on nursing,9545,99.5,0.992
+PubMed indexed,9545,100.0,1.0
+collaboration type,9545,91.9,0.892
+first_author_in_region (known in both),5810,98.6,0.966
+first_author_nursing_school (known in both),7003,99.2,0.98
+last_author_nursing_school (known in both),5928,98.9,0.974
